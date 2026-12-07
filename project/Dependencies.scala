@@ -1,8 +1,8 @@
 import sbt._
 
 object Dependencies {
-  private val zioVersion = "2.1.26"
-  private val awsSdkVersion = "2.55.16"
+  private val zioVersion = "2.1.27"
+  private val awsSdkVersion = "2.59.13"
 
   lazy val awsDynamoDb = "software.amazon.awssdk" % "dynamodb" % awsSdkVersion
   lazy val awsS3 = "software.amazon.awssdk" % "s3" % awsSdkVersion
