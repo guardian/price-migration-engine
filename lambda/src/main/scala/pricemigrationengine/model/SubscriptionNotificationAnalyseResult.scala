@@ -88,9 +88,8 @@ object SubscriptionNotificationAnalyseResult {
         case Print2026C3GWMonthliesUK   => analyseSubscriptionForNotification_Legacy(ratePlanProbeResult)
         case Print2026C3NPMonthliesUK   => analyseSubscriptionForNotification_Legacy(ratePlanProbeResult)
         case Print2026C4NPMonthliesUK   => analyseSubscriptionForNotification_Legacy(ratePlanProbeResult)
-        case Print2026C5GW              =>
-          analyseSubscriptionForNotification_Legacy(ratePlanProbeResult)
-        case Print2026C5NP =>
+        case Print2026C5GW              => Some(SNARReadyToNotify)
+        case Print2026C5NP              =>
           analyseSubscriptionForNotification_Legacy(ratePlanProbeResult)
         case Print2026C6GWQuarterliesNonUK => analyseSubscriptionForNotification_Legacy(ratePlanProbeResult)
       }
